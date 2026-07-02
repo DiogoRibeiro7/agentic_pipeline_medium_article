@@ -1,0 +1,30 @@
+[project]
+name = "agentic-pipeline-errors"
+version = "0.1.0"
+description = "Brownian-like downstream error propagation simulations for agentic pipeline architectures."
+authors = [{ name = "Diogo Ribeiro", email = "hansolo.dj@gmail.com" }]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.10,<4.0"
+keywords = ["agentic", "pipeline", "simulation", "monte-carlo", "error-propagation"]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+]
+
+[project.urls]
+Homepage = "https://github.com/DiogoRibeiro7/agentic_pipeline_medium_article"
+Repository = "https://github.com/DiogoRibeiro7/agentic_pipeline_medium_article"
+
+[tool.poetry]
+packages = [{ include = "agentic_pipeline_errors", from = "src" }]
+
+[tool.poetry.group.dev.dependencies]
+mypy = ">=1.8"
+pytest = ">=8.0"
+pytest-benchmark = ">=4.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0"]
+build-backend = "poetry.core.masonry.api"
